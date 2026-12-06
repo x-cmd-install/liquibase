@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 11 | 25 | 1 | 7 | 30 |
-| last60d | 2026-10-06 | 1 | 31 | 30 | 4 | 13 | 55 |
-| 90d | 2026-09-06 | 1 | 67 | 35 | 6 | 17 | 113 |
-| last180d | 2026-06-08 | 2 | 190 | 39 | 23 | 26 | 302 |
-| 360d | 2025-12-10 | 4 | 377 | 47 | 59 | 43 | 563 |
-| last720d | 2024-12-15 | 11 | 839 | 64 | 282 | 68 | 863 |
+| 30d | 2026-11-06 | 1 | 11 | 25 | 1 | 7 | 27 |
+| last60d | 2026-10-07 | 1 | 31 | 30 | 4 | 13 | 50 |
+| 90d | 2026-09-07 | 1 | 64 | 35 | 6 | 17 | 98 |
+| last180d | 2026-06-09 | 2 | 189 | 39 | 22 | 26 | 298 |
+| 360d | 2025-12-11 | 4 | 374 | 47 | 59 | 43 | 561 |
+| last720d | 2024-12-16 | 11 | 837 | 64 | 281 | 68 | 863 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:30:39Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:42:03Z._
