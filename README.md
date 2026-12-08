@@ -14,13 +14,13 @@ x install liquibase
 
 ## Code insight
 
-Total: **314,077** lines of code across **2294** files in the top 5 languages.
+Total: **314,609** lines of code across **2299** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 122,186 | 21,119 | 24,991 | 1506 |
+| Java | 122,450 | 21,169 | 25,033 | 1507 |
 | Json | 119,220 | 0 | 124 | 17 |
-| Groovy | 43,390 | 1,522 | 7,654 | 396 |
+| Groovy | 43,658 | 1,522 | 7,688 | 400 |
 | Xml | 21,535 | 581 | 2,205 | 319 |
 | Yaml | 3,772 | 35 | 209 | 56 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-08-20)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,652 · **Forks**: 1,989 · **Open issues**: 2,161 · **Contributors**: 640
+- **Stars**: 5,654 · **Forks**: 1,990 · **Open issues**: 2,161 · **Contributors**: 640
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 4224 · **Open PRs**: 89 · **Closed issues**: 1974 · **Open issues**: 187 · **Commits**: 14532
+- **Releases**: 109 · **Merged PRs**: 4230 · **Open PRs**: 91 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14538
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 11 | 25 | 1 | 7 | 27 |
-| last60d | 2026-10-07 | 1 | 31 | 30 | 4 | 13 | 50 |
-| 90d | 2026-09-07 | 1 | 64 | 35 | 6 | 17 | 98 |
-| last180d | 2026-06-09 | 2 | 189 | 39 | 22 | 26 | 298 |
-| 360d | 2025-12-11 | 4 | 374 | 47 | 59 | 43 | 561 |
-| last720d | 2024-12-16 | 11 | 837 | 64 | 281 | 68 | 863 |
+| 30d | 2026-11-08 | 1 | 16 | 29 | 2 | 6 | 33 |
+| last60d | 2026-10-09 | 1 | 36 | 34 | 5 | 12 | 56 |
+| 90d | 2026-09-09 | 1 | 63 | 37 | 7 | 16 | 104 |
+| last180d | 2026-06-11 | 2 | 192 | 41 | 23 | 25 | 304 |
+| 360d | 2025-12-13 | 4 | 380 | 49 | 60 | 42 | 567 |
+| last720d | 2024-12-18 | 11 | 836 | 66 | 279 | 67 | 866 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:42:03Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:10:00Z._
