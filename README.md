@@ -14,13 +14,13 @@ x install liquibase
 
 ## Code insight
 
-Total: **314,609** lines of code across **2299** files in the top 5 languages.
+Total: **315,088** lines of code across **2303** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 122,450 | 21,169 | 25,033 | 1507 |
+| Java | 122,560 | 21,208 | 25,055 | 1510 |
 | Json | 119,220 | 0 | 124 | 17 |
-| Groovy | 43,658 | 1,522 | 7,688 | 400 |
+| Groovy | 44,027 | 1,522 | 7,760 | 401 |
 | Xml | 21,535 | 581 | 2,205 | 319 |
 | Yaml | 3,772 | 35 | 209 | 56 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,654 · **Forks**: 1,990 · **Open issues**: 2,161 · **Contributors**: 640
+- **Stars**: 5,655 · **Forks**: 1,990 · **Open issues**: 2,161 · **Contributors**: 639
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 4230 · **Open PRs**: 91 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14538
+- **Releases**: 109 · **Merged PRs**: 4231 · **Open PRs**: 91 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14539
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 16 | 29 | 2 | 6 | 33 |
-| last60d | 2026-10-09 | 1 | 36 | 34 | 5 | 12 | 56 |
-| 90d | 2026-09-09 | 1 | 63 | 37 | 7 | 16 | 104 |
-| last180d | 2026-06-11 | 2 | 192 | 41 | 23 | 25 | 304 |
-| 360d | 2025-12-13 | 4 | 380 | 49 | 60 | 42 | 567 |
-| last720d | 2024-12-18 | 11 | 836 | 66 | 279 | 67 | 866 |
+| 30d | 2026-11-09 | 1 | 16 | 29 | 2 | 5 | 34 |
+| last60d | 2026-10-10 | 1 | 36 | 34 | 5 | 11 | 57 |
+| 90d | 2026-09-10 | 1 | 63 | 36 | 7 | 16 | 105 |
+| last180d | 2026-06-12 | 2 | 192 | 41 | 23 | 25 | 305 |
+| 360d | 2025-12-14 | 4 | 379 | 49 | 60 | 42 | 568 |
+| last720d | 2024-12-19 | 11 | 836 | 66 | 278 | 67 | 866 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:10:00Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:34:16Z._
