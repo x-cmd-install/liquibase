@@ -14,7 +14,7 @@ x install liquibase
 
 ## Code insight
 
-Total: **315,088** lines of code across **2303** files in the top 5 languages.
+Total: **315,090** lines of code across **2303** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `nightly` (2026-08-20)
-- **Last commit**: 2026-12-08
+- **Latest**: `nightly` (2026-12-09)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,655 · **Forks**: 1,990 · **Open issues**: 2,161 · **Contributors**: 639
+- **Stars**: 5,655 · **Forks**: 1,989 · **Open issues**: 2,161 · **Contributors**: 638
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 4231 · **Open PRs**: 91 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14539
+- **Releases**: 110 · **Merged PRs**: 4234 · **Open PRs**: 90 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14544
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 16 | 29 | 2 | 5 | 34 |
-| last60d | 2026-10-10 | 1 | 36 | 34 | 5 | 11 | 57 |
-| 90d | 2026-09-10 | 1 | 63 | 36 | 7 | 16 | 105 |
-| last180d | 2026-06-12 | 2 | 192 | 41 | 23 | 25 | 305 |
-| 360d | 2025-12-14 | 4 | 379 | 49 | 60 | 42 | 568 |
-| last720d | 2024-12-19 | 11 | 836 | 66 | 278 | 67 | 866 |
+| 30d | 2026-11-10 | 2 | 19 | 30 | 2 | 5 | 41 |
+| last60d | 2026-10-11 | 2 | 39 | 35 | 5 | 11 | 64 |
+| 90d | 2026-09-11 | 2 | 67 | 36 | 6 | 16 | 112 |
+| last180d | 2026-06-13 | 3 | 195 | 41 | 23 | 25 | 312 |
+| 360d | 2025-12-15 | 5 | 381 | 49 | 59 | 42 | 575 |
+| last720d | 2024-12-20 | 12 | 836 | 66 | 278 | 67 | 869 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [liquibase-5.0.4.tar.gz](https://github.com/liquibase/liquibase/releases/download/v5.0.4/liquibase-5.0.4.tar.gz) | 8.4 MiB | `native/unknown` |
-| [liquibase-5.0.4.zip](https://github.com/liquibase/liquibase/releases/download/v5.0.4/liquibase-5.0.4.zip) | 8.4 MiB | `other` |
-| [liquibase-additional-5.0.4.zip](https://github.com/liquibase/liquibase/releases/download/v5.0.4/liquibase-additional-5.0.4.zip) | 9.8 MiB | `other` |
-| [liquibase-core-5.0.4.jar](https://github.com/liquibase/liquibase/releases/download/v5.0.4/liquibase-core-5.0.4.jar) | 3.0 MiB | `other` |
-| [liquibase-windows-x64-installer-5.0.4.exe](https://github.com/liquibase/liquibase/releases/download/v5.0.4/liquibase-windows-x64-installer-5.0.4.exe) | 58.2 MiB | `native/win/x64` |
+| [liquibase-5.0.5.tar.gz](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-5.0.5.tar.gz) | 8.4 MiB | `native/unknown` |
+| [liquibase-5.0.5.zip](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-5.0.5.zip) | 8.4 MiB | `other` |
+| [liquibase-additional-5.0.5.zip](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-additional-5.0.5.zip) | 9.4 MiB | `other` |
+| [liquibase-core-5.0.5.jar](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-core-5.0.5.jar) | 3.0 MiB | `other` |
+| [liquibase-windows-x64-installer-5.0.5.exe](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-windows-x64-installer-5.0.5.exe) | 58.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:34:16Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:06:58Z._
