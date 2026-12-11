@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,655 · **Forks**: 1,989 · **Open issues**: 2,161 · **Contributors**: 638
+- **Stars**: 5,655 · **Forks**: 1,991 · **Open issues**: 2,161 · **Contributors**: 638
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 4234 · **Open PRs**: 90 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14544
+- **Releases**: 110 · **Merged PRs**: 4234 · **Open PRs**: 93 · **Closed issues**: 1975 · **Open issues**: 186 · **Commits**: 14544
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 19 | 30 | 2 | 5 | 41 |
-| last60d | 2026-10-11 | 2 | 39 | 35 | 5 | 11 | 64 |
-| 90d | 2026-09-11 | 2 | 67 | 36 | 6 | 16 | 112 |
-| last180d | 2026-06-13 | 3 | 195 | 41 | 23 | 25 | 312 |
-| 360d | 2025-12-15 | 5 | 381 | 49 | 59 | 42 | 575 |
-| last720d | 2024-12-20 | 12 | 836 | 66 | 278 | 67 | 869 |
+| 30d | 2026-11-11 | 2 | 19 | 31 | 2 | 5 | 41 |
+| last60d | 2026-10-12 | 2 | 39 | 38 | 4 | 11 | 64 |
+| 90d | 2026-09-12 | 2 | 67 | 39 | 6 | 16 | 112 |
+| last180d | 2026-06-14 | 3 | 195 | 44 | 23 | 25 | 312 |
+| 360d | 2025-12-16 | 5 | 381 | 52 | 59 | 42 | 575 |
+| last720d | 2024-12-21 | 12 | 836 | 69 | 278 | 67 | 868 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:06:58Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:49:42Z._
