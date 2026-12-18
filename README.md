@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,661 · **Forks**: 1,992 · **Open issues**: 2,163 · **Contributors**: 639
+- **Stars**: 5,662 · **Forks**: 1,992 · **Open issues**: 2,163 · **Contributors**: 639
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 15 | 32 | 2 | 7 | 39 |
-| last60d | 2026-10-18 | 2 | 36 | 40 | 4 | 12 | 54 |
-| 90d | 2026-09-18 | 2 | 56 | 42 | 5 | 16 | 95 |
-| last180d | 2026-06-20 | 3 | 188 | 47 | 23 | 27 | 299 |
-| 360d | 2025-12-22 | 5 | 377 | 55 | 59 | 44 | 569 |
-| last720d | 2024-12-27 | 12 | 829 | 72 | 278 | 69 | 859 |
+| 30d | 2026-11-18 | 2 | 15 | 32 | 2 | 7 | 39 |
+| last60d | 2026-10-19 | 2 | 33 | 39 | 4 | 12 | 54 |
+| 90d | 2026-09-19 | 2 | 56 | 42 | 5 | 16 | 95 |
+| last180d | 2026-06-21 | 3 | 188 | 47 | 23 | 27 | 299 |
+| 360d | 2025-12-23 | 5 | 377 | 54 | 59 | 44 | 569 |
+| last720d | 2024-12-28 | 12 | 829 | 72 | 278 | 69 | 859 |
 
 ## Release assets
 
@@ -75,6 +75,16 @@ Lowest-scoring checks:
 | [liquibase-core-5.0.5.jar](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-core-5.0.5.jar) | 3.0 MiB | `other` |
 | [liquibase-windows-x64-installer-5.0.5.exe](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-windows-x64-installer-5.0.5.exe) | 58.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/liquibase). **3** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.33.0` | ⚠️ outdated |
+| Nix unstable | `5.0.5` | ✅ latest |
+| Alpine edge | `4.9.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `liquibase` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +94,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:50:36Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:50:42Z._
