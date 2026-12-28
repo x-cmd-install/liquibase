@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 4237 · **Open PRs**: 109 · **Closed issues**: 1975 · **Open issues**: 190 · **Commits**: 14546
+- **Releases**: 110 · **Merged PRs**: 4237 · **Open PRs**: 110 · **Closed issues**: 1975 · **Open issues**: 190 · **Commits**: 14546
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 14 | 44 | 2 | 7 | 21 |
-| last60d | 2026-10-28 | 2 | 27 | 50 | 2 | 11 | 46 |
-| 90d | 2026-09-28 | 2 | 48 | 55 | 5 | 17 | 77 |
-| last180d | 2026-06-30 | 3 | 182 | 58 | 21 | 29 | 283 |
-| 360d | 2026-01-01 | 5 | 375 | 67 | 57 | 45 | 562 |
-| last720d | 2025-01-06 | 12 | 828 | 85 | 277 | 71 | 854 |
+| 30d | 2026-11-28 | 2 | 14 | 45 | 2 | 7 | 21 |
+| last60d | 2026-10-29 | 2 | 26 | 51 | 2 | 11 | 46 |
+| 90d | 2026-09-29 | 2 | 47 | 56 | 5 | 17 | 77 |
+| last180d | 2026-07-01 | 3 | 181 | 59 | 19 | 29 | 283 |
+| 360d | 2026-01-02 | 5 | 375 | 68 | 57 | 45 | 562 |
+| last720d | 2025-01-07 | 11 | 827 | 86 | 276 | 71 | 850 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for liquibase lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:23:57Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:18:57Z._
