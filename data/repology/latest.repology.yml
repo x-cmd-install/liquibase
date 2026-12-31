@@ -1,3 +1,36 @@
+- repo: nix_stable_24_05
+  srcname: liquibase
+  visiblename: liquibase
+  version: 4.27.0
+  origversion: null
+  status: outdated
+  summary: Version Control for your database
+  maintainers:
+    - jsoo1@asu.edu
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: liquibase
+  visiblename: liquibase
+  version: 4.29.2
+  origversion: null
+  status: outdated
+  summary: Version Control for your database
+  maintainers:
+    - jsoo1@asu.edu
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: liquibase
+  visiblename: liquibase
+  version: 4.31.1
+  origversion: null
+  status: outdated
+  summary: Version Control for your database
+  maintainers:
+    - jsoo1@asu.edu
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: liquibase
   visiblename: liquibase
@@ -61,39 +94,6 @@
   origversion: null
   status: outdated
   summary: Library for database change tracking
-- repo: nix_stable_24_05
-  srcname: liquibase
-  visiblename: liquibase
-  version: 4.27.0
-  origversion: null
-  status: outdated
-  summary: Version Control for your database
-  maintainers:
-    - jsoo1@asu.edu
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: liquibase
-  visiblename: liquibase
-  version: 4.29.2
-  origversion: null
-  status: outdated
-  summary: Version Control for your database
-  maintainers:
-    - jsoo1@asu.edu
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: liquibase
-  visiblename: liquibase
-  version: 4.31.1
-  origversion: null
-  status: outdated
-  summary: Version Control for your database
-  maintainers:
-    - jsoo1@asu.edu
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: liquibase
   visiblename: liquibase
@@ -138,32 +138,18 @@
   status: newest
   licenses:
     - Apache-2.0
-- repo: pkgsrc_2026_2
-  srcname: databases/liquibase
+- repo: vaur
+  srcname: liquibase
   binname: liquibase
-  visiblename: databases/liquibase
-  version: 3.5.5
-  origversion: null
+  visiblename: liquibase
+  version: 5.0.4
+  origversion: 5.0.4-1
   status: outdated
-  summary: Database Change Management
+  summary: VCS source control tailored for database management
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - databases
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: databases/liquibase
-  binname: liquibase
-  visiblename: databases/liquibase
-  version: 3.5.5
-  origversion: null
-  status: outdated
-  summary: Database Change Management
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - databases
-  vulnerable: true
+    - eugene@aur
+  licenses:
+    - FSL-1.1-ALv2
 - repo: epel_7
   srcname: liquibase
   visiblename: liquibase
@@ -199,6 +185,32 @@
   summary: manage SQL database schemas via config files
   maintainers:
     - ports@openbsd.org
+  categories:
+    - databases
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: databases/liquibase
+  binname: liquibase
+  visiblename: databases/liquibase
+  version: 3.5.5
+  origversion: null
+  status: outdated
+  summary: Database Change Management
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - databases
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: databases/liquibase
+  binname: liquibase
+  visiblename: databases/liquibase
+  version: 3.5.5
+  origversion: null
+  status: outdated
+  summary: Database Change Management
+  maintainers:
+    - pkgsrc-users@netbsd.org
   categories:
     - databases
   vulnerable: true
