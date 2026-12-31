@@ -43,27 +43,27 @@ x install liquibase
 ## 发布
 
 - **最新版本**: `nightly` (2026-12-09)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 5,669 · **Fork**: 1,995 · **开放 issue**: 2,165 · **贡献者**: 639
+- **Star**: 5,670 · **Fork**: 1,995 · **开放 issue**: 2,165 · **贡献者**: 639
 
 ## 累计统计
 
-- **发布数**: 110 · **已合并 PR**: 4239 · **开放 PR**: 112 · **已关闭 issue**: 1975 · **开放 issue**: 190 · **提交数**: 14548
+- **发布数**: 110 · **已合并 PR**: 4242 · **开放 PR**: 109 · **已关闭 issue**: 1975 · **开放 issue**: 190 · **提交数**: 14551
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 16 | 45 | 2 | 6 | 24 |
-| last60d | 2026-10-31 | 2 | 26 | 53 | 2 | 11 | 49 |
-| 90d | 2026-10-01 | 2 | 45 | 58 | 5 | 17 | 80 |
-| last180d | 2026-07-03 | 3 | 181 | 61 | 19 | 29 | 286 |
-| 360d | 2026-01-04 | 5 | 377 | 70 | 57 | 45 | 565 |
-| last720d | 2025-01-09 | 11 | 822 | 88 | 276 | 71 | 847 |
+| 30d | 2026-12-01 | 2 | 17 | 42 | 2 | 5 | 27 |
+| last60d | 2026-11-01 | 2 | 29 | 50 | 2 | 11 | 52 |
+| 90d | 2026-10-02 | 2 | 48 | 55 | 5 | 17 | 83 |
+| last180d | 2026-07-04 | 3 | 184 | 58 | 18 | 29 | 289 |
+| 360d | 2026-01-05 | 5 | 378 | 67 | 57 | 45 | 568 |
+| last720d | 2025-01-10 | 11 | 824 | 85 | 276 | 71 | 849 |
 
 ## Release 资产
 
@@ -75,6 +75,16 @@ x install liquibase
 | [liquibase-core-5.0.5.jar](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-core-5.0.5.jar) | 3.0 MiB | `other` |
 | [liquibase-windows-x64-installer-5.0.5.exe](https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-windows-x64-installer-5.0.5.exe) | 58.5 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/liquibase) 上共有 **21** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**18** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `4.33.0` | ⚠️ outdated |
+| Nix unstable | `5.0.5` | ✅ latest |
+| Alpine edge | `4.9.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 liquibase 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `liquibase` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +94,4 @@ liquibase 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:12:01Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:11:04Z._
